@@ -17,7 +17,7 @@ build:
   version: "1.0"
 
 accounts:
-  message: "Willkommen in der Sperma Bank - geprüft und zeugungsstark"
+  message: "Willkommen in der Sperma Production Bank - geprüft und zeugungsstark"
   contactDetails:
     name: "Hermann Depot - Sperma von 3 Generationen"
     email: "{cipher}6a9f34d18ac7c485198482edf2144b79fe8d8256bf558211513b3d0b13745c9c0478a4d08b31c32ee2553784f48119e6"
