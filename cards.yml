@@ -17,7 +17,7 @@ build:
   version: "1.25"
 
 cards:
-  message: "Default - Welcome in der CARDS Bank - immer tagfrisch"
+  message: "Default Card - Welcome in der CARDS Bank - immer tagfrisch"
   contactDetails:
     name: "Jim Southerlands - Developer"
     email: "{cipher}56e27cf78318c20e2403fc32469123a642b10cb408e7ca3e40108ee9ad7c94a9bc6ba4f752440e386a322835abfade1e"
