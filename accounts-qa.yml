@@ -1,20 +1,3 @@
-spring:
-  application:
-    name: accounts
-  datasource:
-    url: jdbc:postgresql://localhost:5433/qa_db
-    username: postgres
-    password: "{cipher}45d4d14b96398625d9f56c792a4c131643a16acd30950e9423a233bbc356f5ab"
-    driver-class-name: "org.postgresql.Driver"
-    properties:
-      schema: public
-
-  jpa:
-    hibernate:
-      ddl-auto: update
-    show-sql: true
-    database-platform: org.hibernate.dialect.PostgreSQLDialect
-
 build:
   version: "2.0"
 
