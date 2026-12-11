@@ -4,7 +4,7 @@ build:
 accounts:
   message: "Natursekt (Urin) und Kaviar (Kot) von schönen Frauen - QA Qualität direkt aus ihrer Quelle"
   contactDetails:
-    name: "Maria Bar Gevelsberg"
+    name: "Maria Bar && Nightclub Gevelsberg"
     # mariabar@bar-gev.de
     email: "{cipher}c98104d63591083e3ee444dba1f5adef51de40e0fa55820eebb50e7e23adf7103091991366af84d2db22c3381197435a"
   onCallSupport:
